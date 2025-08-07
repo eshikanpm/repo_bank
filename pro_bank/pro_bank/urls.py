@@ -20,4 +20,5 @@ from django.urls import include, path
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('api4/v4/', include('app4.urls')),
+    path('account/', include('account.urls')),
 ]
